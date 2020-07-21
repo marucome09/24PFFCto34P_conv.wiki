@@ -24,30 +24,55 @@ rotaryについては、ロータリーエンコーダーの設定ですので�
 
 ## ff.cfg
 interface = ibmpc
+
 host = unspecified
+
 pin02 = rdy    
+
 pin34 = chg
+
 write-protect = no
+
 side-select-glitch-filter = 0
+
 track-change = instant
+
 write-drain = instant
+
 index-suppression = yes
+
 head-settle-ms = 12
+
 motor-delay = 20
+
 chgrst = step
+
 ejected-on-startup = no
+
 image-on-startup = last
+
 display-probe-ms = 3000
+
 autoselect-file-secs = 2
+
 autoselect-folder-secs = 2
+
 folder-sort = always
+
 sort-priority = folders
+
 nav-mode = default
+
 nav-loop = yes
+
 twobutton-action = zero
+
 rotary = full
+
 display-type = oled-128x32
+
 oled-font = 6x13
+
 extend-image = yes
 
 ***
