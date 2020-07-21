@@ -8,16 +8,13 @@
 
 各設定は、下のリンクからチェックできます。
 
-PC互換機用FDD (IDC/フラットケーブルコネクタ34P）
+[Connect FDD for PC](https://github.com/marucome09/24PFFCto34P_conv/wiki/Connect-FDD)
 
-HxC for Gotek
+[hxc for gotek](https://github.com/marucome09/24PFFCto34P_conv/wiki/Connect-HxC-for-gotek)
 
-FlashFloppy 
+[FlashFloppy](https://github.com/marucome09/24PFFCto34P_conv/wiki/Connect-FlashFloppy)
 
 
-A側（外側）：34pコネクタの2番ピンにFFC24Pのready信号を接続します。
-
-B側（内側、コネクタ側）：FFC24pのmotor onに同期させます。
 
 
 
