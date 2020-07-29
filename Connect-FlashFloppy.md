@@ -73,7 +73,7 @@ nav-loop = yes
 
 twobutton-action = zero
 
-rotary = full
+rotary = half
 
 display-type = oled-128x32
 
