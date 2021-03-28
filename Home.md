@@ -15,11 +15,12 @@
 
 この基板には設定があり、接続する機器に応じて設定を変更する必要があります。正しく設定を行わないと正常に動作しないので注意が必要です。
 
+
 ![product24pin](https://github.com/marucome09/24PFFCto34P_conv/blob/master/product24pin.JPG )
 
 設定はこのジャンパーで行います。外側（A側）と、内側（B側）があります。
 
-- A側：2番ピンにready信号を割り当てます（FlashFloppy など、2番ピンにready信号が割り当てることができるFDDの場合に有効です）。
+- A側：2番ピンにready信号を割り当てます（FlashFloppy など、2番ピンにready信号が割り当てることができるFDDやエミュレーターの場合に有効です）。
 
 - B側：motor on 信号とready信号を連動させます（motor on 信号とready信号が直結になっています。2番ピンにReady信号が割り当てられないPC用FDDの場合は有効です、海外製のアダプターは多くがこの配線です）
 
